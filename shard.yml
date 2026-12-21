@@ -1,0 +1,10 @@
+name: ara3394
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Codes & Ciphers Study Coach — plans a friendly study routine for letter codes: sessions, exercises, review and streak goal (ARA 3394, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3394:
+    main: src/main.cr
